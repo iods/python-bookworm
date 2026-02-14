@@ -1,0 +1,12 @@
+{
+	"books": {
+		"book": [
+			{
+				"id": 1,
+				"title": "Cannery Row",
+				"author": "John Steinbeck",
+				"published": 1955
+			}
+		]
+	}
+}
