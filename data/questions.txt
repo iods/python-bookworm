@@ -1,0 +1,52 @@
+questions.txt
+
+1. list of questions
+2. store answers
+3. randomly pick questions or display all questions
+4. keep track of answers (how are we keeping track of the answers?)
+5. display answers
+6. show top and bottom (what is the word for this?) rank the answers
+
+questions
+
+what book are you reading? text
+have you read this before? yes no
+
+Characters
+	main characters
+	secondary characters
+	antagonist
+	protagonist
+
+setting
+	overall
+	specific scene
+
+plot and climax
+	was it clear
+	was it interesting
+
+solution
+	was it clear
+	did it make sense
+
+characters
+character development
+atmosphere
+writing style
+plot
+intrigue
+logic
+enjoyment
+
+final score
+	unique
+	appeal
+	character
+
+take the final score added up
+scrape good reads, add to base score
+divide by 10 for final score.
+
+
+
